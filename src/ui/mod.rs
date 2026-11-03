@@ -1356,7 +1356,7 @@ fn draw_credits_popup(f: &mut Frame, area: Rect) {
         .style(popup_style);
     f.render_widget(block, popup_rect);
 
-    let text = "Created by Kara Zajac (.leviathan)\n\nhttps://github.com/KaraZajac";
+    let text = "Created by Kara Zajac (.kara)\n\nhttps://github.com/KaraZajac";
     let para = Paragraph::new(text)
         .style(popup_style)
         .wrap(Wrap { trim: true });
